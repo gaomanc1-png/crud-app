@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /Users/gaomancheng/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /tmp/npm-bootstrap/bin/npm-cli.js "$@"
